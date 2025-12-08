@@ -1,0 +1,1136 @@
+{
+  "items": [
+    {
+      "_comment": "A handguard for M1895 rifles and compatibles. Equipped with an M-LOK interface for installation of tactical equipment. Manufactured by Ranger Point Precision. Green version.",
+      "_id": "67ff279dea587611b008095d",
+      "_tpl": "67ff279dea587611b008095d",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "A top rail for M1895 rifles and compatibles. Allows installation of various optics. Manufactured by XS Sights.",
+      "_id": "67c54210d0538d12ec036c0e",
+      "_tpl": "67c54210d0538d12ec036c0e",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "An ergonomic trigger for M1895 rifles and compatibles. Manufactured by Ranger Point Precision. Black version.",
+      "_id": "67ff1e209d1f778973073376",
+      "_tpl": "67ff1e209d1f778973073376",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "An ergonomic hammer extension for M1895 rifles and compatibles. Manufactured by Ranger Point Precision.",
+      "_id": "67c5414226265106dd06979c",
+      "_tpl": "67c5414226265106dd06979c",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "An extended loop lever for M1895 rifles and compatibles. Manufactured by Ranger Point Precision.",
+      "_id": "67c5418f26265106dd06979e",
+      "_tpl": "67c5418f26265106dd06979e",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "A handguard for M1895 rifles and compatibles. Equipped with an M-LOK interface for installation of tactical equipment. Manufactured by Ranger Point Precision.",
+      "_id": "67c542baac40c36449066500",
+      "_tpl": "67c542baac40c36449066500",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "A top rail for the COSTA handguard for M1895 rifles and compatibles. Manufactured by Ranger Point Precision.",
+      "_id": "67c542ecac40c36449066508",
+      "_tpl": "67c542ecac40c36449066508",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "An ergonomic hammer extension for M1895 rifles and compatibles. Manufactured by Ranger Point Precision. Black version.",
+      "_id": "67ff1eaf8e8db1dcb80ccad8",
+      "_tpl": "67ff1eaf8e8db1dcb80ccad8",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "A 5 inch top rail for M1895 rifles and compatibles. Allows installation of various optics. Manufactured by Ranger Point Precision.",
+      "_id": "67c541fcb032bbdb530201be",
+      "_tpl": "67c541fcb032bbdb530201be",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "A standard stock for the Marlin MXLR rifle.",
+      "_id": "67c541ba5b84f7f36c03e555",
+      "_tpl": "67c541ba5b84f7f36c03e555",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "A standard-issue hammer for the Marlin MXLR rifle.",
+      "_id": "67c5412bb032bbdb530201ba",
+      "_tpl": "67c5412bb032bbdb530201ba",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "A 5-round .308 ME tube magazine for the Marlin MXLR rifle.",
+      "_id": "67c5424826265106dd0697a4",
+      "_tpl": "67c5424826265106dd0697a4",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "A Ghost type front sight for M1895 rifles and compatibles. Manufactured by XS Sights.",
+      "_id": "67c5427eac40c364490664f6",
+      "_tpl": "67c5427eac40c364490664f6",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "A polymer stock for M1895 and compatibles. Manufactured by Magpul.",
+      "_id": "67c541d45b84f7f36c03e557",
+      "_tpl": "67c541d45b84f7f36c03e557",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "A polymer stock for M1895 rifles and compatibles. Manufactured by Magpul. Flat Dark Earth version.",
+      "_id": "67ff2c16c593c7b94a095e56",
+      "_tpl": "67ff2c16c593c7b94a095e56",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "An aluminum stock for M1895 rifles and compatibles. Manufactured by Ranger Point Precision.",
+      "_id": "67c541ca26265106dd0697a0",
+      "_tpl": "67c541ca26265106dd0697a0",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "A 24 inch .308 ME barrel for the Marlin MXLR rifle.",
+      "_id": "67c5425e26265106dd0697a7",
+      "_tpl": "67c5425e26265106dd0697a7",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "A Ghost Ring type rear sight for M1895 and compatibles. Manufactured by XS Sights.",
+      "_id": "67c5422726265106dd0697a2",
+      "_tpl": "67c5422726265106dd0697a2",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "The classic Marlin 1895 lever-action rifle in the MXLR (Marlin Express LEVERevolution) variant. A modern take on the timeless Henry-style lever-action. Comes in a chrome finish and chambered for the special .308 Marlin Express cartridge.",
+      "_id": "67c6de3ce39861860909e8e5",
+      "_tpl": "67c6de3ce39861860909e8e5",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "A handguard for M1895 rifles and compatibles. Equipped with an M-LOK interface for installation of tactical equipment. Manufactured by Ranger Point Precision.",
+      "_id": "67c5429fac40c364490664f8",
+      "_tpl": "67c5429fac40c364490664f8",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "A .308 Marlin Express cartridge loaded with a soft-point expanding bullet, developed specifically for Marlin MX and MXLR rifles.",
+      "_id": "67c540cfb032bbdb530201b8",
+      "_tpl": "67c540cfb032bbdb530201b8",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "An aluminum stock for M1895 rifles and compatibles. Manufactured by Ranger Point Precision. Green version.",
+      "_id": "67ff1fa88e8db1dcb80ccada",
+      "_tpl": "67ff1fa88e8db1dcb80ccada",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "An ergonomic trigger for M1895 rifles and compatibles. Manufactured by Ranger Point Precision.",
+      "_id": "67c5411f26265106dd06979a",
+      "_tpl": "67c5411f26265106dd06979a",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "A handguard for M1895 rifles and compatibles. Equipped with an M-LOK interface for installation of tactical equipment. Manufactured by Magpul.",
+      "_id": "67c542aeb032bbdb530201c6",
+      "_tpl": "67c542aeb032bbdb530201c6",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "A standard-issue trigger for the Marlin MXLR rifle.",
+      "_id": "67c54114d0538d12ec036c0a",
+      "_tpl": "67c54114d0538d12ec036c0a",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "A handguard for M1895 rifles and compatibles. Equipped with an M-LOK interface for installation of tactical equipment. Manufactured by Ranger Point Precision. Flat Dark Earth version.",
+      "_id": "67ff24b9079850d544096ea6",
+      "_tpl": "67ff24b9079850d544096ea6",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "A rifle cartridge developed in 2007 by American companies Marlin Firearms and Hornady for the lever-action hunting rifles Marlin Model 308MX and Marlin Model 308MXLR. It is based on the .307 Winchester and was designed to reproduce that cartridge’s high ballistic performance.",
+      "_id": "67c540c3d0538d12ec036c08",
+      "_tpl": "67c540c3d0538d12ec036c08",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "An aluminum stock for M1895 rifles and compatibles. Manufactured by Ranger Point Precision. Flat Dark Earth version.",
+      "_id": "67ff1f9f32abb9a4280b5178",
+      "_tpl": "67ff1f9f32abb9a4280b5178",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "An ergonomic hammer extension for the Marlin MXLR.",
+      "_id": "67c5414ed0538d12ec036c0c",
+      "_tpl": "67c5414ed0538d12ec036c0c",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "A standard loop lever for the Marlin MXLR.",
+      "_id": "67c54183b032bbdb530201bc",
+      "_tpl": "67c54183b032bbdb530201bc",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "A handguard for M1895 rifles and compatibles. Equipped with an M-LOK interface for installation of tactical equipment. Manufactured by Magpul. Flat Dark Earth version.",
+      "_id": "67ff26a2abb53266190dfc6c",
+      "_tpl": "67ff26a2abb53266190dfc6c",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "A handguard for M1895 rifles and compatibles. Equipped with an M-LOK interface for installation of tactical equipment. Manufactured by Ranger Point Precision. Flat Dark Earth version.",
+      "_id": "67ff2792ea587611b0080956",
+      "_tpl": "67ff2792ea587611b0080956",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "A standard rear sight for the Marlin MXLR rifle.",
+      "_id": "67c5428ab032bbdb530201c4",
+      "_tpl": "67c5428ab032bbdb530201c4",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "A standard handguard for the Marlin MXLR rifle.",
+      "_id": "67c542c126265106dd0697ab",
+      "_tpl": "67c542c126265106dd0697ab",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "A handguard for M1895 rifles and compatibles. Equipped with an M-LOK interface for installation of tactical equipment. Manufactured by Ranger Point Precision. Green version.",
+      "_id": "67ff24c0abb53266190dfc66",
+      "_tpl": "67ff24c0abb53266190dfc66",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "A standard front sight for the Marlin MXLR rifle.",
+      "_id": "67c54270b032bbdb530201c2",
+      "_tpl": "67c54270b032bbdb530201c2",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "Malboro Cigarettes are a big hit with the wealthier part of the local smoking populace.",
+      "_id": "573476d324597737da2adc13",
+      "_tpl": "573476d324597737da2adc13",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "A piece of cloth, typically a bandana, covering the face from nose and below, is the most typical attribute of a street gang member.",
+      "_id": "572b7fa524597762b747ce82",
+      "_tpl": "572b7fa524597762b747ce82",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "Apollo Soyuz cigarettes. Inhaling those will potentially make you cough up to the stars in your eyes.",
+      "_id": "573475fb24597737fb1379e1",
+      "_tpl": "573475fb24597737fb1379e1",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "The most popular whiskey among the PMCs. The unique filtration of the drink occurs through charcoal obtained from the burning of Samara sugar birch. This is an alcohol drink, and alcohol is harmful. Especially for such a warrior like you.",
+      "_id": "5d403f9186f7743cac3f229b",
+      "_tpl": "5d403f9186f7743cac3f229b",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "Mmmmm... Pevko. The legendary drink of the streets of Tarkov.",
+      "_id": "62a09f32621468534a797acb",
+      "_tpl": "62a09f32621468534a797acb",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "The image of a typical street punk would not be complete without Wilston cigarettes.",
+      "_id": "573476f124597737e04bf328",
+      "_tpl": "573476f124597737e04bf328",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "A small amount of canned beef stew, commonly referred to as \"tushonka\", can be stored for years, thus rivaling condensed milk in importance as a food supply for both military and tourists.",
+      "_id": "57347d7224597744596b4e72",
+      "_tpl": "57347d7224597744596b4e72",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "A 1 litre box of milk that mysteriously survived until now. Drink at your own discretion.",
+      "_id": "575146b724597720a27126d5",
+      "_tpl": "575146b724597720a27126d5",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "A cheap replica of some 3-day assault pack with a MOLLE attachment system, adapted and enhanced by the owner as much as their creativity allowed. Does not offer much comfort, and volume is far lower than that of a proper 3-day pack, but it's still a backpack alright.",
+      "_id": "56e335e4d2720b6c058b456d",
+      "_tpl": "56e335e4d2720b6c058b456d",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "Strike Cigarettes can be sold off to traders for their personal use later.",
+      "_id": "5734770f24597738025ee254",
+      "_tpl": "5734770f24597738025ee254",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "A large amount of canned beef stew, commonly referred to as \"tushonka\", can be stored for years, thus rivaling condensed milk in importance as a food supply for both military and tourists.",
+      "_id": "57347da92459774491567cf5",
+      "_tpl": "57347da92459774491567cf5",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "Yeeeeeeee-haaaaaaaaaaaaw! Or not...",
+      "_id": "5aa2b9ede5b5b000137b758b",
+      "_tpl": "5aa2b9ede5b5b000137b758b",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+    {
+      "_comment": "The Umka M33-SET1 vest is designed for hunters, travelers, field professionals and security officers.",
+      "_id": "6034cf5fffd42c541047f72e",
+      "_tpl": "6034cf5fffd42c541047f72e",
+      "slotId": "hideout",
+      "parentId": "hideout",
+      "upd": {
+        "StackObjectsCount": 999999999,
+        "UnlimitedCount": true
+      }
+    },
+          {
+            "_comment": "MXLRStockPreset",
+            "_id": "69362abb7133bc329463b3c1",
+            "_tpl": "67c6de3ce39861860909e8e5",
+			"parentId": "hideout",
+			"slotId": "hideout",
+			"upd": {
+				"UnlimitedCount": true,
+				"StackObjectsCount": 999999999
+      }
+    },
+          {
+            "_id": "69362abb7133bc329463b3c2",
+            "_tpl": "67c5424826265106dd0697a4",
+            "parentId": "69362abb7133bc329463b3c1",
+            "slotId": "mod_magazine"
+          },
+          {
+            "_id": "69362abb7133bc329463b3c3",
+            "_tpl": "67c541ba5b84f7f36c03e555",
+            "parentId": "69362abb7133bc329463b3c1",
+            "slotId": "mod_stock"
+          },
+          {
+            "_id": "69362abb7133bc329463b3c4",
+            "_tpl": "67c5425e26265106dd0697a7",
+            "parentId": "69362abb7133bc329463b3c1",
+            "slotId": "mod_barrel"
+          },
+          {
+            "_id": "69362abb7133bc329463b3c5",
+            "_tpl": "67c54114d0538d12ec036c0a",
+            "parentId": "69362abb7133bc329463b3c1",
+            "slotId": "mod_trigger"
+          },
+          {
+            "_id": "69362abb7133bc329463b3c6",
+            "_tpl": "67c5412bb032bbdb530201ba",
+            "parentId": "69362abb7133bc329463b3c1",
+            "slotId": "mod_hammer"
+          },
+          {
+            "_id": "69362abb7133bc329463b3c7",
+            "_tpl": "67c54183b032bbdb530201bc",
+            "parentId": "69362abb7133bc329463b3c1",
+            "slotId": "mod_charge"
+          },
+          {
+            "_id": "69362abb7133bc329463b3c8",
+            "_tpl": "67c542c126265106dd0697ab",
+            "parentId": "69362abb7133bc329463b3c4",
+            "slotId": "mod_handguard"
+          },
+          {
+            "_id": "69362abb7133bc329463b3c9",
+            "_tpl": "67c54270b032bbdb530201c2",
+            "parentId": "69362abb7133bc329463b3c4",
+            "slotId": "mod_sight_front",
+            "upd": {
+              "Sight": {
+                "ScopesCurrentCalibPointIndexes": [
+                  0
+                ],
+                "ScopesSelectedModes": [
+                  0
+                ],
+                "SelectedScope": 0,
+                "ScopeZoomValue": 0
+              }
+            }
+          },
+          {
+            "_id": "69362abb7133bc329463b3ca",
+            "_tpl": "67c5428ab032bbdb530201c4",
+            "parentId": "69362abb7133bc329463b3c4",
+            "slotId": "mod_sight_rear",
+            "upd": {
+              "Sight": {
+                "ScopesCurrentCalibPointIndexes": [
+                  0
+                ],
+                "ScopesSelectedModes": [
+                  0
+                ],
+                "SelectedScope": 0,
+                "ScopeZoomValue": 0
+              }
+            }
+          }
+  ],
+  "barter_scheme": {
+    "69362abb7133bc329463b3c1": [
+      [
+        {
+          "_comment": "MXLR Stock Preset",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 83874
+        }
+      ]
+    ],
+    "67ff279dea587611b008095d": [
+      [
+        {
+          "_comment": "A handguard for M1895 rifles and compatibles. Equipped with an M-LOK interface for installation of tactical equipment. Manufactured by Ranger Point Precision. Green version.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 7950
+        }
+      ]
+    ],
+    "67c54210d0538d12ec036c0e": [
+      [
+        {
+          "_comment": "A top rail for M1895 rifles and compatibles. Allows installation of various optics. Manufactured by XS Sights.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 2160
+        }
+      ]
+    ],
+    "67ff1e209d1f778973073376": [
+      [
+        {
+          "_comment": "An ergonomic trigger for M1895 rifles and compatibles. Manufactured by Ranger Point Precision. Black version.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 2760
+        }
+      ]
+    ],
+    "67c5414226265106dd06979c": [
+      [
+        {
+          "_comment": "An ergonomic hammer extension for M1895 rifles and compatibles. Manufactured by Ranger Point Precision.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 820
+        }
+      ]
+    ],
+    "67c5418f26265106dd06979e": [
+      [
+        {
+          "_comment": "An extended loop lever for M1895 rifles and compatibles. Manufactured by Ranger Point Precision.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 3790
+        }
+      ]
+    ],
+    "67c542baac40c36449066500": [
+      [
+        {
+          "_comment": "A handguard for M1895 rifles and compatibles. Equipped with an M-LOK interface for installation of tactical equipment. Manufactured by Ranger Point Precision.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 7950
+        }
+      ]
+    ],
+    "67c542ecac40c36449066508": [
+      [
+        {
+          "_comment": "A top rail for the COSTA handguard for M1895 rifles and compatibles. Manufactured by Ranger Point Precision.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 2240
+        }
+      ]
+    ],
+    "67ff1eaf8e8db1dcb80ccad8": [
+      [
+        {
+          "_comment": "An ergonomic hammer extension for M1895 rifles and compatibles. Manufactured by Ranger Point Precision. Black version.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 820
+        }
+      ]
+    ],
+    "67c541fcb032bbdb530201be": [
+      [
+        {
+          "_comment": "A 5 inch top rail for M1895 rifles and compatibles. Allows installation of various optics. Manufactured by Ranger Point Precision.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 1980
+        }
+      ]
+    ],
+    "67c541ba5b84f7f36c03e555": [
+      [
+        {
+          "_comment": "A standard stock for the Marlin MXLR rifle.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 6279
+        }
+      ]
+    ],
+    "67c5412bb032bbdb530201ba": [
+      [
+        {
+          "_comment": "A standard-issue hammer for the Marlin MXLR rifle.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 1302
+        }
+      ]
+    ],
+    "67c5424826265106dd0697a4": [
+      [
+        {
+          "_comment": "A 5-round .308 ME tube magazine for the Marlin MXLR rifle.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 1806
+        }
+      ]
+    ],
+    "67c5427eac40c364490664f6": [
+      [
+        {
+          "_comment": "A Ghost type front sight for M1895 rifles and compatibles. Manufactured by XS Sights.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 860
+        }
+      ]
+    ],
+    "67c541d45b84f7f36c03e557": [
+      [
+        {
+          "_comment": "A polymer stock for M1895 and compatibles. Manufactured by Magpul.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 7480
+        }
+      ]
+    ],
+    "67ff2c16c593c7b94a095e56": [
+      [
+        {
+          "_comment": "A polymer stock for M1895 rifles and compatibles. Manufactured by Magpul. Flat Dark Earth version.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 7480
+        }
+      ]
+    ],
+    "67c541ca26265106dd0697a0": [
+      [
+        {
+          "_comment": "An aluminum stock for M1895 rifles and compatibles. Manufactured by Ranger Point Precision.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 9450
+        }
+      ]
+    ],
+    "67c5425e26265106dd0697a7": [
+      [
+        {
+          "_comment": "A 24 inch .308 ME barrel for the Marlin MXLR rifle.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 11004
+        }
+      ]
+    ],
+    "67c5422726265106dd0697a2": [
+      [
+        {
+          "_comment": "A Ghost Ring type rear sight for M1895 and compatibles. Manufactured by XS Sights.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 930
+        }
+      ]
+    ],
+    "67c6de3ce39861860909e8e5": [
+      [
+        {
+          "_comment": "The classic Marlin 1895 lever-action rifle in the MXLR (Marlin Express LEVERevolution) variant. A modern take on the timeless Henry-style lever-action. Comes in a chrome finish and chambered for the special .308 Marlin Express cartridge.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 55555
+        }
+      ]
+    ],
+    "67c5429fac40c364490664f8": [
+      [
+        {
+          "_comment": "A handguard for M1895 rifles and compatibles. Equipped with an M-LOK interface for installation of tactical equipment. Manufactured by Ranger Point Precision.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 7180
+        }
+      ]
+    ],
+    "67c540cfb032bbdb530201b8": [
+      [
+        {
+          "_comment": "A .308 Marlin Express cartridge loaded with a soft-point expanding bullet, developed specifically for Marlin MX and MXLR rifles.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 199
+        }
+      ]
+    ],
+    "67ff1fa88e8db1dcb80ccada": [
+      [
+        {
+          "_comment": "An aluminum stock for M1895 rifles and compatibles. Manufactured by Ranger Point Precision. Green version.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 9450
+        }
+      ]
+    ],
+    "67c5411f26265106dd06979a": [
+      [
+        {
+          "_comment": "An ergonomic trigger for M1895 rifles and compatibles. Manufactured by Ranger Point Precision.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 2760
+        }
+      ]
+    ],
+    "67c542aeb032bbdb530201c6": [
+      [
+        {
+          "_comment": "A handguard for M1895 rifles and compatibles. Equipped with an M-LOK interface for installation of tactical equipment. Manufactured by Magpul.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 6450
+        }
+      ]
+    ],
+    "67c54114d0538d12ec036c0a": [
+      [
+        {
+          "_comment": "A standard-issue trigger for the Marlin MXLR rifle.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 1764
+        }
+      ]
+    ],
+    "67ff24b9079850d544096ea6": [
+      [
+        {
+          "_comment": "A handguard for M1895 rifles and compatibles. Equipped with an M-LOK interface for installation of tactical equipment. Manufactured by Ranger Point Precision. Flat Dark Earth version.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 7180
+        }
+      ]
+    ],
+    "67c540c3d0538d12ec036c08": [
+      [
+        {
+          "_comment": "A rifle cartridge developed in 2007 by American companies Marlin Firearms and Hornady for the lever-action hunting rifles Marlin Model 308MX and Marlin Model 308MXLR. It is based on the .307 Winchester and was designed to reproduce that cartridge’s high ballistic performance.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 523
+        }
+      ]
+    ],
+    "67ff1f9f32abb9a4280b5178": [
+      [
+        {
+          "_comment": "An aluminum stock for M1895 rifles and compatibles. Manufactured by Ranger Point Precision. Flat Dark Earth version.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 9450
+        }
+      ]
+    ],
+    "67c5414ed0538d12ec036c0c": [
+      [
+        {
+          "_comment": "An ergonomic hammer extension for the Marlin MXLR.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 651
+        }
+      ]
+    ],
+    "67c54183b032bbdb530201bc": [
+      [
+        {
+          "_comment": "A standard loop lever for the Marlin MXLR.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 935
+        }
+      ]
+    ],
+    "67ff26a2abb53266190dfc6c": [
+      [
+        {
+          "_comment": "A handguard for M1895 rifles and compatibles. Equipped with an M-LOK interface for installation of tactical equipment. Manufactured by Magpul. Flat Dark Earth version.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 6450
+        }
+      ]
+    ],
+    "67ff2792ea587611b0080956": [
+      [
+        {
+          "_comment": "A handguard for M1895 rifles and compatibles. Equipped with an M-LOK interface for installation of tactical equipment. Manufactured by Ranger Point Precision. Flat Dark Earth version.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 7950
+        }
+      ]
+    ],
+    "67c5428ab032bbdb530201c4": [
+      [
+        {
+          "_comment": "A standard rear sight for the Marlin MXLR rifle.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 819
+        }
+      ]
+    ],
+    "67c542c126265106dd0697ab": [
+      [
+        {
+          "_comment": "A standard handguard for the Marlin MXLR rifle.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 3654
+        }
+      ]
+    ],
+    "67ff24c0abb53266190dfc66": [
+      [
+        {
+          "_comment": "A handguard for M1895 rifles and compatibles. Equipped with an M-LOK interface for installation of tactical equipment. Manufactured by Ranger Point Precision. Green version.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 7180
+        }
+      ]
+    ],
+    "67c54270b032bbdb530201c2": [
+      [
+        {
+          "_comment": "A standard front sight for the Marlin MXLR rifle.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 756
+        }
+      ]
+    ],
+    "573476d324597737da2adc13": [
+      [
+        {
+          "_comment": "Malboro Cigarettes are a big hit with the wealthier part of the local smoking populace.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 5551
+        }
+      ]
+    ],
+    "572b7fa524597762b747ce82": [
+      [
+        {
+          "_comment": "A piece of cloth, typically a bandana, covering the face from nose and below, is the most typical attribute of a street gang member.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 9473
+        }
+      ]
+    ],
+    "573475fb24597737fb1379e1": [
+      [
+        {
+          "_comment": "Apollo Soyuz cigarettes. Inhaling those will potentially make you cough up to the stars in your eyes.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 18035
+        }
+      ]
+    ],
+    "5d403f9186f7743cac3f229b": [
+      [
+        {
+          "_comment": "The most popular whiskey among the PMCs. The unique filtration of the drink occurs through charcoal obtained from the burning of Samara sugar birch. This is an alcohol drink, and alcohol is harmful. Especially for such a warrior like you.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 33436
+        }
+      ]
+    ],
+    "62a09f32621468534a797acb": [
+      [
+        {
+          "_comment": "Mmmmm... Pevko. The legendary drink of the streets of Tarkov.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 20458
+        }
+      ]
+    ],
+    "573476f124597737e04bf328": [
+      [
+        {
+          "_comment": "The image of a typical street punk would not be complete without Wilston cigarettes.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 14011
+        }
+      ]
+    ],
+    "57347d7224597744596b4e72": [
+      [
+        {
+          "_comment": "A small amount of canned beef stew, commonly referred to as \"tushonka\", can be stored for years, thus rivaling condensed milk in importance as a food supply for both military and tourists.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 24686
+        }
+      ]
+    ],
+    "575146b724597720a27126d5": [
+      [
+        {
+          "_comment": "A 1 litre box of milk that mysteriously survived until now. Drink at your own discretion.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 29770
+        }
+      ]
+    ],
+    "56e335e4d2720b6c058b456d": [
+      [
+        {
+          "_comment": "A cheap replica of some 3-day assault pack with a MOLLE attachment system, adapted and enhanced by the owner as much as their creativity allowed. Does not offer much comfort, and volume is far lower than that of a proper 3-day pack, but it's still a backpack alright.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 17282
+        }
+      ]
+    ],
+    "5734770f24597738025ee254": [
+      [
+        {
+          "_comment": "Strike Cigarettes can be sold off to traders for their personal use later.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 4916
+        }
+      ]
+    ],
+    "57347da92459774491567cf5": [
+      [
+        {
+          "_comment": "A large amount of canned beef stew, commonly referred to as \"tushonka\", can be stored for years, thus rivaling condensed milk in importance as a food supply for both military and tourists.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 35744
+        }
+      ]
+    ],
+    "5aa2b9ede5b5b000137b758b": [
+      [
+        {
+          "_comment": "Yeeeeeeee-haaaaaaaaaaaaw! Or not...",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 61830
+        }
+      ]
+    ],
+    "6034cf5fffd42c541047f72e": [
+      [
+        {
+          "_comment": "The Umka M33-SET1 vest is designed for hunters, travelers, field professionals and security officers.",
+          "_tpl": "5449016a4bdc2d6f028b456f",
+          "count": 22831
+        }
+      ]
+    ]
+  },
+  "loyal_level_items": {
+    "67ff279dea587611b008095d": 1,
+    "69362abb7133bc329463b3c1": 1,
+    "67c54210d0538d12ec036c0e": 1,
+    "67ff1e209d1f778973073376": 1,
+    "67c5414226265106dd06979c": 1,
+    "67c5418f26265106dd06979e": 1,
+    "67c542baac40c36449066500": 1,
+    "67c542ecac40c36449066508": 1,
+    "67ff1eaf8e8db1dcb80ccad8": 1,
+    "67c541fcb032bbdb530201be": 1,
+    "67c541ba5b84f7f36c03e555": 1,
+    "67c5412bb032bbdb530201ba": 1,
+    "67c5424826265106dd0697a4": 1,
+    "67c5427eac40c364490664f6": 1,
+    "67c541d45b84f7f36c03e557": 1,
+    "67ff2c16c593c7b94a095e56": 1,
+    "67c541ca26265106dd0697a0": 1,
+    "67c5425e26265106dd0697a7": 1,
+    "67c5422726265106dd0697a2": 1,
+    "67c6de3ce39861860909e8e5": 1,
+    "67c5429fac40c364490664f8": 1,
+    "67c540cfb032bbdb530201b8": 1,
+    "67ff1fa88e8db1dcb80ccada": 1,
+    "67c5411f26265106dd06979a": 1,
+    "67c542aeb032bbdb530201c6": 1,
+    "67c54114d0538d12ec036c0a": 1,
+    "67ff24b9079850d544096ea6": 1,
+    "67c540c3d0538d12ec036c08": 1,
+    "67ff1f9f32abb9a4280b5178": 1,
+    "67c5414ed0538d12ec036c0c": 1,
+    "67c54183b032bbdb530201bc": 1,
+    "67ff26a2abb53266190dfc6c": 1,
+    "67ff2792ea587611b0080956": 1,
+    "67c5428ab032bbdb530201c4": 1,
+    "67c542c126265106dd0697ab": 1,
+    "67ff24c0abb53266190dfc66": 1,
+    "67c54270b032bbdb530201c2": 1,
+    "573476d324597737da2adc13": 1,
+    "572b7fa524597762b747ce82": 1,
+    "573475fb24597737fb1379e1": 1,
+    "5d403f9186f7743cac3f229b": 1,
+    "62a09f32621468534a797acb": 1,
+    "573476f124597737e04bf328": 1,
+    "57347d7224597744596b4e72": 1,
+    "575146b724597720a27126d5": 1,
+    "56e335e4d2720b6c058b456d": 1,
+    "5734770f24597738025ee254": 1,
+    "57347da92459774491567cf5": 1,
+    "5aa2b9ede5b5b000137b758b": 1,
+    "6034cf5fffd42c541047f72e": 1
+  }
+}
